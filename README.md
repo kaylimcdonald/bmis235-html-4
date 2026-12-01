@@ -1,11 +1,11 @@
-# Path Finder: BMIS 235 HTML-4 Final Site
+# link lab: BMIS 235 HTML-4 Final Site
 
 **Live site:** _https://bmis235-html-4.kmcdonald4.workers.dev/_
 **Path:** 3 · Full build
 
 ## Concept
 
-Path Finder is a learning tool for one HTML-1 to HTML-3 concept: **links, images, and file paths**
+link lab is a learning tool for one HTML-1 to HTML-3 concept: **links, images, and file paths**
 (`<a href>`, `<img src alt>`, relative paths, `../`). Those three things cause most broken links and missing
 images on class websites.
 
@@ -21,10 +21,11 @@ Progress is saved in the browser with `localStorage`, so nothing is sent anywher
 
 ## Built for how I learn
 
-<!-- The three things that help me learn is visuals, quizzes, and just imply setting a timer that can track how long I focus for so that I can review my notes and the material that I need to learn. The learn page shows the material and adds visuals so that I can truly understand how the information is applicable. The practice page quizzes me, so that I can realize what I know, and the concepts that I need to spend more time on. The focus page just has a timer with a few different lengths of time so that I can track how much time I'm spending on certain classes or studying certain subjects. -->
-- **Seeing how it works visually:** _…the playground and inspector on the Learn page…_
-- **Quizzing myself:** _…instant feedback that explains why, and puzzles that accept any correct path…_
-- **Timed study sessions:** _…the Focus timer, the streak, and the progress cards on Home…_
+The three things that help me learn are visuals, quizzes, and a timer so that I can track how long I focus for and review my notes and the material that I need to learn.
+
+- **Seeing how it works visually:** The learn page shows the material and also adds visual elements so that I can understand how the information is applicable.
+- **Quizzing myself:** The practice page quizzes me, so that I can realize what I know, and the concepts that I need to spend more time on.
+- **Timed study sessions:** The focus page has a timer with a few different lengths of time so that I can track how much time I'm spending on certain classes or studying certain subjects.
 
 ## By hand vs by AI
 
