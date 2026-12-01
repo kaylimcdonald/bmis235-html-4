@@ -61,10 +61,10 @@ this README outline.
 
 ## Classmate testing (Path 1 classmate)
 
-- **Tester:** _name_
-- **What they tried:** _…_
-- **Their feedback:** _…_
-- **What I changed because of it:** _… (link the commit)_
+- **Tester:** Bridget
+- **What they tried:** the Learn, Practice, and Focus pages
+- **Their feedback:** She said that the site was really good, but the Learn page could be confusing for someone who doesn't have some basic HTML knowledge. 
+- **What I changed because of it:** I added a New to HTML section that explains basic knowledge https://github.com/kaylimcdonald/bmis235-html-4/commit/7bd797584c7e7e69a3e8df703de9813bf81e7f41
 
 ## Deploying
 
